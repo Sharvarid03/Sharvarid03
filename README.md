@@ -54,15 +54,7 @@ A responsive front-end music streaming website built with multiple pages, song s
 
 ---
 
-## 📊 GitHub Stats
 
-![Sharvari's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sharvarid03\&show_icons=true\&theme=radical\&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Sharvarid03\&theme=radical\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sharvarid03\&layout=compact\&theme=radical\&hide_border=true)
-
----
 
 ## 🎓 Education
 
